@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Checkout — Pikachu World</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body{background:linear-gradient(135deg,#ffea6a,#fff3b0)}
+    a{display:inline-block;margin:20px 24px;color:#111;text-decoration:none;font-weight:700}
+    #checkoutArea{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start;max-width:1180px;margin:0 auto;padding:0 24px 40px}
+    #orderSummary{background:rgba(255,255,255,0.92);border:1px solid rgba(0,0,0,0.08);border-radius:24px;padding:24px}
+    #orderSummary .grid{display:grid;gap:18px}
+    #orderSummary .card{display:flex;align-items:center;gap:16px;padding:14px;border-radius:18px;border:1px solid rgba(0,0,0,0.06);background:#fff}
+    #orderSummary .card img{width:100px;height:100px;object-fit:contain;border-radius:16px;background:#f9f1bf}
+    #orderSummary .card div{display:grid;gap:6px}
+    #orderSummary p{margin:18px 0 0;font-size:1.05rem;font-weight:700;color:#111}
+    #checkoutForm{display:grid;gap:16px;background:rgba(255,255,255,0.95);border:1px solid rgba(0,0,0,0.08);border-radius:24px;padding:24px}
+    #checkoutForm label{font-weight:700;color:#222}
+    #checkoutForm input,#checkoutForm textarea{width:100%;padding:14px 16px;border-radius:16px;border:1px solid rgba(0,0,0,0.12);background:#fff}
+    #checkoutForm button{width:100%;padding:14px 18px;border-radius:999px;border:none;background:#ffb300;color:#111;font-weight:800;cursor:pointer;transition:transform .2s,box-shadow .2s}
+    #checkoutForm button:hover{transform:translateY(-2px);box-shadow:0 16px 30px rgba(0,0,0,0.12)}
+    #orderResult{max-width:calc(100% - 48px)}
+    @media(max-width:900px){#checkoutArea{grid-template-columns:1fr;gap:20px}a{margin:16px 18px}}
+  </style>
+</head>
+<body>
+  <a href="index.html">← Continue shopping</a>
+  <main class="content-section">
+    <h1>Checkout</h1>
+    <div id="checkoutArea">
+      <div id="orderSummary"></div>
+      <form id="checkoutForm" action="#" onsubmit="return false;">
+        <label for="cname">Name</label>
+        <input id="cname" required>
+        <label for="cemail">Email</label>
+        <input id="cemail" type="email" required>
+        <label for="caddr">Address</label>
+        <textarea id="caddr" rows="3" required></textarea>
+        <button id="placeOrder" class="btn" type="submit">Place Order</button>
+      </form>
+      <div id="orderResult" style="display:none;margin-top:12px;padding:12px;border-radius:8px;background:#e8f5e9;color:#2e7d32"></div>
+    </div>
+  </main>
+  <script>
+    // read cart from localStorage and show summary
+    const CART_KEY='pikachu_cart_v1';
+    function loadCart(){try{const r=localStorage.getItem(CART_KEY);return r?JSON.parse(r):[]}catch(e){return[]}}
+    const cart=loadCart();
+    const summary=document.getElementById('orderSummary');
+    if(cart.length===0){summary.innerHTML='<p>Your cart is empty.</p>'} else{
+      let total=0; const ul=document.createElement('div'); ul.className='grid';
+      cart.forEach(it=>{ total += it.price*it.qty; const el=document.createElement('div'); el.className='card'; el.innerHTML = `<img src="${it.image}" alt="${it.name}"><div><strong>${it.name}</strong><div>Qty: ${it.qty}</div><div>₹${it.price}</div></div>`; ul.appendChild(el); });
+      summary.appendChild(ul);
+      const t=document.createElement('p'); t.innerHTML = '<strong>Total: ₹'+total+'</strong>'; summary.appendChild(t);
+    }
+    document.getElementById('checkoutForm').addEventListener('submit',()=>{
+      // fake place order
+      localStorage.removeItem(CART_KEY);
+      document.getElementById('orderResult').style.display='block';
+      document.getElementById('orderResult').textContent='Order placed! Thank you.';
+      document.getElementById('placeOrder').disabled=true;
+    });
+  </script>
+</body>
+</html>

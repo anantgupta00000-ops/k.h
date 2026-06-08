@@ -1,0 +1,11 @@
+{
+  "name": "pikachu-site",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "eslint": "^8.0.0"
+  },
+  "scripts": {
+    "lint:js": "eslint . --ext .js,.html"
+  }
+}

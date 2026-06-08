@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="800" height="800" role="img" aria-label="Pikachu illustration">
+  <defs>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000" flood-opacity="0.15"/></filter>
+  </defs>
+  <g filter="url(#s)">
+    <circle cx="100" cy="100" r="70" fill="#FFD700"/>
+    <ellipse cx="70" cy="85" rx="12" ry="18" fill="#000"/>
+    <ellipse cx="130" cy="85" rx="12" ry="18" fill="#000"/>
+    <circle cx="70" cy="120" r="10" fill="#FF5252"/>
+    <circle cx="130" cy="120" r="10" fill="#FF5252"/>
+    <path d="M82 125 q18 12 36 0" stroke="#000" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M58 50 l-18 -22" stroke="#000" stroke-width="10" stroke-linecap="round"/>
+    <path d="M142 50 l18 -22" stroke="#000" stroke-width="10" stroke-linecap="round"/>
+  </g>
+</svg>

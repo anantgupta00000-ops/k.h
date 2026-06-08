@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Pikachu Theme</title>
+    <link rel="icon" href="pikachu.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="A cheerful Pikachu-themed demo site with gallery and contact section">
+    <meta name="author" content="Pikachu Fan">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <div class="brand">
+                <span class="logo" aria-hidden="true">⚡ Pikachu Store</span>
+                <span class="brand-tag">Cute products for fans</span>
+            </div>
+            <button class="menu-toggle" aria-expanded="false" aria-controls="primary-menu">☰ Menu</button>
+            <ul id="primary-menu" class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-copy">
+                <span class="eyebrow">New collection</span>
+                <h1>Shop the Best Pikachu Gifts</h1>
+                <p>Discover plush toys, posters, banners, and keychains in a bright responsive store layout.</p>
+                <div class="hero-actions">
+                    <a href="#products" class="btn">Shop Products</a>
+                    <a href="#gallery" class="btn btn-secondary">See Gallery</a>
+                </div>
+                <ul class="hero-stats">
+                    <li><strong>8+</strong> items</li>
+                    <li><strong>100%</strong> responsive</li>
+                    <li><strong>Fast</strong> browsing</li>
+                </ul>
+            </div>
+            <div class="hero-visual">
+                <img src="pikachu.png" class="pikachu" alt="Pikachu mascot" loading="lazy">
+            </div>
+        </section>
+
+        <section id="about" class="content-section">
+            <div class="section-header">
+                <span class="eyebrow">About</span>
+                <h2>Bright design built for mobile and desktop</h2>
+            </div>
+            <p>Pikachu Store is built to look great on every screen. The site uses a clean card layout, responsive grid sections, and a simple cart flow so customers can easily browse and order favorite products.</p>
+        </section>
+
+        <section id="products" class="content-section products">
+            <div class="section-header">
+                <span class="eyebrow">Products</span>
+                <h2>Featured Pikachu Items</h2>
+            </div>
+            <p class="section-copy">Choose from fan-favorite items with real product photos from your folder.</p>
+            <div class="product-grid">
+                <article class="product" data-id="plush-1" data-name="Soft Pikachu Plush" data-price="499">
+                    <div class="media"><img src="unisex-yellow-pokemon-embroidery-finish-pikachu-soft-toy.png" alt="Soft Pikachu plush toy" loading="lazy"></div>
+                    <h3>Soft Pikachu Plush</h3>
+                    <p class="price">₹499</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </article>
+                <article class="product" data-id="banner-1" data-name="Pikachu Banner" data-price="299">
+                    <div class="media"><img src="202604_TwoColumnBanner_PairedPikachu-Johto_Mobile.jpg" alt="Pikachu banner" loading="lazy"></div>
+                    <h3>Pikachu Banner</h3>
+                    <p class="price">₹299</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </article>
+                <article class="product" data-id="poster-1" data-name="Pikachu Poster" data-price="199">
+                    <div class="media"><img src="Pikachu.jfif" alt="Pikachu poster" loading="lazy"></div>
+                    <h3>Pikachu Poster</h3>
+                    <p class="price">₹199</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </article>
+                <article class="product" data-id="keychain-1" data-name="Pikachu Keychain" data-price="249">
+                    <div class="media"><img src="Soft-PVC-Rubber-3D-Keychain-Cute-Cartoon-Pokemon-Pikachu-Doll-Pendant-Key-Chain-with-Wrist-Strap-Girl-Gift-Bag-Accessories-Keyring.avif" alt="Pikachu keychain" loading="lazy"></div>
+                    <h3>Pikachu Keychain</h3>
+                    <p class="price">₹249</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </article>
+                <article class="product" data-id="pokemon-1" data-name="Pikachu Gift Pack" data-price="349">
+                    <div class="media"><img src="Pokémon.jfif" alt="Pikachu gift pack" loading="lazy"></div>
+                    <h3>Pikachu Gift Pack</h3>
+                    <p class="price">₹349</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </article>
+                <article class="product" data-id="art-1" data-name="Pikachu Wall Art" data-price="279">
+                    <div class="media"><img src="images.jfif" alt="Pikachu wall art" loading="lazy"></div>
+                    <h3>Pikachu Wall Art</h3>
+                    <p class="price">₹279</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </article>
+                <article class="product" data-id="fanart-1" data-name="Pikachu Fan Art" data-price="339">
+                    <div class="media"><img src="3659243439079497.jfif" alt="Pikachu fan art" loading="lazy"></div>
+                    <h3>Pikachu Fan Art</h3>
+                    <p class="price">₹339</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </article>
+                <article class="product" data-id="poster2-1" data-name="Pikachu Retro Poster" data-price="319">
+                    <div class="media"><img src="40602834136999703.jfif" alt="Pikachu retro poster" loading="lazy"></div>
+                    <h3>Pikachu Retro Poster</h3>
+                    <p class="price">₹319</p>
+                    <button class="add-to-cart">Add to Cart</button>
+                </article>
+            </div>
+        </section>
+
+        <section id="gallery" class="content-section gallery">
+            <div class="section-header">
+                <span class="eyebrow">Gallery</span>
+                <h2>Product photos from your folder</h2>
+            </div>
+            <div class="grid">
+                <figure class="card"><img src="Pikachu.jfif" alt="Pikachu poster" loading="lazy"><figcaption>Pikachu poster</figcaption></figure>
+                <figure class="card"><img src="unisex-yellow-pokemon-embroidery-finish-pikachu-soft-toy.png" alt="Pikachu plush" loading="lazy"><figcaption>Soft plush</figcaption></figure>
+                <figure class="card"><img src="Soft-PVC-Rubber-3D-Keychain-Cute-Cartoon-Pokemon-Pikachu-Doll-Pendant-Key-Chain-with-Wrist-Strap-Girl-Gift-Bag-Accessories-Keyring.avif" alt="Pikachu keychain" loading="lazy"><figcaption>Keychain</figcaption></figure>
+                <figure class="card"><img src="202604_TwoColumnBanner_PairedPikachu-Johto_Mobile.jpg" alt="Pikachu banner" loading="lazy"><figcaption>Banner</figcaption></figure>
+                <figure class="card"><img src="3659243439079497.jfif" alt="Pikachu fan art" loading="lazy"><figcaption>Fan art</figcaption></figure>
+                <figure class="card"><img src="40602834136999703.jfif" alt="Pikachu retro poster" loading="lazy"><figcaption>Retro poster</figcaption></figure>
+            </div>
+        </section>
+
+        <section id="contact" class="content-section contact-section">
+            <div class="section-header">
+                <span class="eyebrow">Contact</span>
+                <h2>Send a message</h2>
+            </div>
+            <p>Have questions or want a custom order? Send a quick note and we will reply soon.</p>
+            <form class="contact-form" action="#" onsubmit="return false;">
+                <label for="name">Name</label>
+                <input id="name" type="text" placeholder="Your name">
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="you@example.com">
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" placeholder="Say hello..."></textarea>
+                <button class="btn" type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-column">
+                <h4>About</h4>
+                <p>Pikachu World is a small demo site showcasing products and gallery items for fans.</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Newsletter</h4>
+                <form class="newsletter" action="#" onsubmit="return false;">
+                    <input type="email" placeholder="you@example.com" aria-label="Email for newsletter">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+
+            <div class="footer-column">
+                <h4>Social</h4>
+                <p>Follow: <a href="#">Twitter</a> · <a href="#">Instagram</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Made with ⚡ and smiles — Pikachu Fan © 2026</p>
+            <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <noscript><link rel="stylesheet" href="noscript.css"></noscript>
+
+    <!-- Cart UI -->
+    <button id="cartButton" class="cart-button" aria-label="Open cart">Cart (<span id="cartCount">0</span>)</button>
+    <div id="cartModal" class="cart-modal" aria-hidden="true">
+        <div class="cart-panel">
+            <header class="cart-header">
+                <h3>Your Cart</h3>
+                <button id="closeCart" aria-label="Close cart">✕</button>
+            </header>
+            <div id="cartItems" class="cart-items"></div>
+            <div class="cart-footer">
+                <div class="cart-total">Total: <strong id="cartTotal">₹0</strong></div>
+                <div class="cart-actions">
+                    <a id="checkoutBtn" class="btn" href="checkout.html">Checkout</a>
+                    <button id="clearCart" class="btn">Clear</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
